@@ -1,0 +1,18 @@
+{
+  "owner_id": 0,
+  "low_disk_gib": 10,
+  "tasks": [
+    {
+      "id": "network",
+      "name": "Диагностика сети",
+      "program": "%SystemRoot%\\System32\\ipconfig.exe",
+      "args": ["/all"]
+    },
+    {
+      "id": "system",
+      "name": "Информация о системе",
+      "program": "/usr/bin/uname",
+      "args": ["-a"]
+    }
+  ]
+}
